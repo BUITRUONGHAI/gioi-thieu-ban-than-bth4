@@ -1,0 +1,161 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f6f9;
+    color: #222;
+}
+
+header {
+    background-color: #0b5ed7;
+    color: #fff;
+    text-align: center;
+    padding: 28px 16px;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 6px;
+}
+
+.container {
+    max-width: 850px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+.card {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+    color: #0b5ed7;
+    margin-bottom: 12px;
+    font-size: 1.35rem;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.avatar {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #0b5ed7;
+    flex-shrink: 0;
+}
+
+a {
+    color: #0b5ed7;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 6px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+}
+
+th,
+td {
+    border: 1px solid #d0d7de;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #e9f1ff;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: 600;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+button {
+    width: fit-content;
+    padding: 10px 20px;
+    background-color: #0b5ed7;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #084298;
+}
+
+footer {
+    text-align: center;
+    padding: 16px;
+    color: #555;
+    font-size: 0.9rem;
+}
+
+/* Tối ưu giao diện cho điện thoại */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .profile {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .avatar {
+        width: 110px;
+        height: 110px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
